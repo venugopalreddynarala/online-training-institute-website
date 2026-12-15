@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Enquire about enrollment or request a free course demo from Trinetra Tech Academy.">
+  <title>Enroll | Trinetra Tech Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="Trinetra Tech Academy home"><span class="brand-mark">T</span><span class="brand-copy"><strong>TRINETRA</strong><small>TECH ACADEMY</small></span></a>
+    <div class="nav-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="courses.html">Courses</a><a href="index.html#internships">Internships</a><a href="index.html#career-support">Career Support</a><a href="blog.html">Blog</a><a href="contact.html">Contact Us</a></div>
+    <a class="button button-small nav-cta" href="#enrollment-form" aria-current="page">Enroll Now <span aria-hidden="true">↗</span></a>
+  </nav></header>
+  <main>
+    <section class="form-page container">
+      <section class="form-intro">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Your next step</p>
+        <h1>Learn skills.<br><span class="text-accent">Build careers.</span></h1>
+        <p>Tell us what you’re interested in and how you’d like to learn. We’ll use your enquiry to discuss course options, batches, and next steps.</p>
+        <div class="form-aside-note"><span aria-hidden="true">✳</span><p><strong>Not sure where to start?</strong><br>Request a free demo and ask us about the course first.</p></div>
+        <a class="text-link form-side-link" href="#demo-request">Jump to free demo request <span aria-hidden="true">↓</span></a>
+      </section>
+      <section class="form-panel" id="enrollment-form" aria-labelledby="registration-title">
+        <div class="form-panel-heading"><p class="eyebrow">Enrollment enquiry</p><h2 id="registration-title">Tell us about yourself</h2><p>Fields marked <span class="required-mark">*</span> are required.</p></div>
+        <form class="site-form" action="#" method="post">
+          <div class="form-grid">
+            <div class="form-field"><label for="student-name">Full name <span class="required-mark">*</span></label><input id="student-name" name="student_name" type="text" autocomplete="name" required></div>
+            <div class="form-field"><label for="student-email">Email address <span class="required-mark">*</span></label><input id="student-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="form-field"><label for="student-mobile">Mobile number <span class="required-mark">*</span></label><input id="student-mobile" name="mobile" type="tel" autocomplete="tel" required></div>
+            <div class="form-field"><label for="qualification">Qualification</label><input id="qualification" name="qualification" type="text" placeholder="e.g. B.Sc. Computer Science"></div>
+            <fieldset class="form-field form-options"><legend>Gender <span class="optional-note">(optional)</span></legend><div class="choice-row"><label class="choice"><input type="radio" name="gender" value="woman"> Woman</label><label class="choice"><input type="radio" name="gender" value="man"> Man</label><label class="choice"><input type="radio" name="gender" value="prefer-not-to-say"> Prefer not to say</label></div></fieldset>
+            <div class="form-field"><label for="student-dob">Date of birth</label><input id="student-dob" name="date_of_birth" type="date"></div>
+            <div class="form-field"><label for="course-choice">Interested course <span class="required-mark">*</span></label><select id="course-choice" name="course" required><option value="" selected disabled>Choose a course</option><option>Python Programming</option><option>Python Full Stack</option><option>Java Full Stack</option><option>MERN Stack Development</option><option>Artificial Intelligence &amp; Machine Learning</option><option>Data Science</option><option>Data Analytics</option><option>UI/UX Design</option><option>Cloud Computing &amp; DevOps</option><option>Cyber Security</option><option>Software Testing</option><option>Web Development</option><option>Internship program</option></select></div>
+            <div class="form-field"><label for="learning-mode">Preferred learning mode <span class="required-mark">*</span></label><select id="learning-mode" name="learning_mode" required><option value="" selected disabled>Choose a mode</option><option>Online</option><option>Offline / classroom (availability to be confirmed)</option><option>Either mode</option></select></div>
+            <fieldset class="form-field form-options form-span"><legend>Skills you’re interested in <span class="optional-note">(choose any)</span></legend><div class="choice-row"><label class="choice"><input type="checkbox" name="skills" value="programming"> Programming</label><label class="choice"><input type="checkbox" name="skills" value="data"> Data</label><label class="choice"><input type="checkbox" name="skills" value="design"> UI/UX design</label><label class="choice"><input type="checkbox" name="skills" value="cloud"> Cloud / DevOps</label><label class="choice"><input type="checkbox" name="skills" value="career-change"> Career change</label></div></fieldset>
+            <div class="form-field form-span"><label for="student-address">Address</label><textarea id="student-address" name="address" rows="2" autocomplete="street-address" placeholder="City and area"></textarea></div>
+            <div class="form-field form-span"><label for="student-message">Message</label><textarea id="student-message" name="message" rows="3" placeholder="What would you like to learn or ask us?"></textarea></div>
+          </div>
+          <p class="form-privacy">Share only the details needed for an enquiry. This static demo does not securely store or transmit form submissions.</p>
+          <div class="form-actions"><button class="button" type="submit">Send enquiry <span aria-hidden="true">↗</span></button><button class="button button-outline" type="reset">Reset form</button></div>
+          <p class="form-demo-note">To receive enrolment enquiries, connect this form to a secure backend before publishing.</p>
+        </form>
+      </section>
+    </section>
+    <section class="demo-section" id="demo-request">
+      <div class="container demo-layout">
+        <div><p class="eyebrow">Free demo class</p><h2>Your future starts<br>with <span class="text-accent">one step.</span></h2><p>Not sure which course is right for you? Request a free demo to explore the teaching approach and ask for guidance before enrolling.</p><p class="demo-assurance">No commitment. Demo timing and availability will be confirmed by the academy.</p></div>
+        <form class="demo-form" action="#" method="post">
+          <h3>Request a demo</h3>
+          <div class="form-grid">
+            <div class="form-field"><label for="demo-name">Full name <span class="required-mark">*</span></label><input id="demo-name" name="demo_name" type="text" autocomplete="name" required></div>
+            <div class="form-field"><label for="demo-email">Email address <span class="required-mark">*</span></label><input id="demo-email" name="demo_email" type="email" autocomplete="email" required></div>
+            <div class="form-field"><label for="demo-mobile">Mobile number <span class="required-mark">*</span></label><input id="demo-mobile" name="demo_mobile" type="tel" autocomplete="tel" required></div>
+            <div class="form-field"><label for="demo-course">Course of interest</label><select id="demo-course" name="demo_course"><option value="">Choose a course</option><option>Python Full Stack</option><option>Data Analytics</option><option>Java Full Stack</option><option>Web Development</option><option>Other course</option></select></div>
+          </div>
+          <button class="button" type="submit">Request my free demo <span aria-hidden="true">↗</span></button>
+          <p class="form-demo-note">Demo form only; connect a secure form service or backend to receive requests.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark">T</span><span class="brand-copy"><strong>TRINETRA</strong><small>TECH ACADEMY</small></span></a><p>Learn. Build. Succeed.<br>IT training and career development.</p></div>
+      <div class="footer-column"><h2>Explore</h2><a href="about.html">About us</a><a href="courses.html">Courses</a><a href="index.html#internships">Internships</a><a href="index.html#career-support">Career support</a><a href="blog.html">Blog</a></div>
+      <div class="footer-column"><h2>Contact</h2><a href="mailto:hello@example.com">hello@example.com</a><a href="tel:+000000000000">+00 000 000 0000</a><a href="contact.html">Hyderabad, Telangana</a></div>
+      <div class="footer-column"><h2>Get started</h2><a href="registration.html">Enroll now</a><a href="#demo-request">Book a free demo</a><a href="contact.html">Send an enquiry</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Trinetra Tech Academy</span><span>Proposed Hyderabad location; premises to be confirmed.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
